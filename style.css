@@ -1,0 +1,160 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6;  
+ background: linear-gradient(120deg, #ffecd2, #a7829a);
+   
+}
+
+
+nav {
+    position: absolute;
+    top: 0; width: 100%;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 50px;
+    background-color: rgb(145, 127, 137);
+}
+nav.scrolled { background:#ce1186e1; color: #070707; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+nav .logo { font-size: 24px; font-weight: bold; color: inherit; }
+nav .nav-links { list-style: none; display: flex; }
+nav .nav-links li { margin-left: 30px; }
+nav .nav-links li a { text-decoration: none; color: inherit;  }
+nav .nav-links li a:hover { color: #fff; border-bottom: 2px solid #fff; }
+
+
+.hero-section {
+     height: 160vh; display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; 
+    color: #fff;
+    background: url('https://i.pinimg.com/736x/69/13/ba/6913ba22ad5492354f476d71cfac7936.jpg') center/cover no-repeat;
+}
+.hero-section h1 { font-size: 48px; margin-bottom: 20px; }
+.hero-section p { font-size: 20px; margin-bottom: 30px; }
+.cta-btn {
+    padding: 12px 30px; background: rgb(146, 10, 94); color: #fff; text-decoration: none; border-radius: 5px;
+   
+}
+.cta-btn:hover { background: rgb(44, 7, 42); }
+
+
+section { padding: 40px 30px; }
+.about-section, .attractions-section, .hotels-section, .contact-section {
+     text-align: center;  }
+.cards {display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 100px;
+  margin-top: 30px;
+ }
+.card { background: #fff; border-radius: 8px; overflow: hidden; gap: 80px;
+     box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 300px; text-align: center;
+      padding-bottom: 20px; transition: transform 0.3s; }
+.card:hover { transform: translateY(-10px); }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card h3 { margin: 5px 0 10px 0; }
+.card p { padding: 0 10px; }
+
+
+.cta-section {  color: #fff; text-align: center; padding: 80px 50px; }
+.cta-section .cta-btn { margin-top: 20px; }
+
+.testimonials {
+  
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.testimonials h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.testimonial-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.testimonial-card {
+ 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  max-width: 300px;
+  padding: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.testimonial-card p {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.testimonial-card h3 {
+  color: #250529;
+  font-weight: 600;
+}
+
+.contact-container {
+    margin-left: 270px;
+   margin-top: 7px;
+      width: 60%;
+      max-width: 450px;
+     padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+     
+    }
+ h2 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #0f0f0f;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+  input, select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #b40909;
+      border-radius: 8px;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: #FF5E62;
+      outline: none;
+      box-shadow: 0 0 6px rgba(255,94,98,0.4);
+    }
+     button {
+      background:  rgb(146, 10, 94);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 100%;
+    }
+
+    button:hover {
+      background: rgb(44, 7, 42);
+    }
+
+
+@media (max-width: 768px){
+    nav { padding: 15px 20px; }
+    .cards { flex-direction: column; align-items: center; }
+    section { padding: 80px 20px; }
+}
